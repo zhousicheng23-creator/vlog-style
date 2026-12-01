@@ -4,10 +4,10 @@
 
 | 技能 | 职责 | 入口 |
 | --- | --- | --- |
-| vlog-coordinator 1.0.5 | 总指挥定位成片反馈、分配职责、维护交付和状态 | [SKILL.md](skills/vlog-coordinator/SKILL.md) |
-| vlog-material-planner 1.0.5 | 策划判断待选素材、叙事和话术，交具体源窗 | [SKILL.md](skills/vlog-material-planner/SKILL.md) |
-| vlog-editor 1.0.4 | Terra 负责局部画声判断、剪辑、混音和成片验收 | [SKILL.md](skills/vlog-editor/SKILL.md) |
-| vlog-bgm 1.0.5 | 配乐师核曲源和段落覆盖，交独立音乐轨与版本 cues | [SKILL.md](skills/vlog-bgm/SKILL.md) |
+| vlog-coordinator 1.0.6 | 总指挥定位成片反馈、协调 Planner 先定剪法、维护交付和状态 | [SKILL.md](skills/vlog-coordinator/SKILL.md) |
+| vlog-material-planner 1.0.6 | 策划确认选段、叙事和画声落点，复用有效交接 | [SKILL.md](skills/vlog-material-planner/SKILL.md) |
+| vlog-editor 1.0.5 | Terra 按确认方案剪辑，处理定位明确的一步技术修正及成片验收 | [SKILL.md](skills/vlog-editor/SKILL.md) |
+| vlog-bgm 1.0.6 | 配乐师核曲源、覆盖与段落力度，交独立音乐轨与版本 cues | [SKILL.md](skills/vlog-bgm/SKILL.md) |
 | vlog-retrospective 1.0.1 | Astra 按用户反馈、版本差异和制作证据复盘技能 | [SKILL.md](skills/vlog-retrospective/SKILL.md) |
 | vlog-style 2.0.4 | 研究生日常的共同审美、声音、字幕、封面和独立外观检查 | [SKILL.md](skills/vlog-style/SKILL.md) · [说明](skills/vlog-style/README.md) |
 | video-transitions 1.1.2 | 动作蒙版、缓动滑屏、短暗场、画面填字片尾及对应声音同步 | [SKILL.md](skills/video-transitions/SKILL.md) · [说明](skills/video-transitions/README.md) |
