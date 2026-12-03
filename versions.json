@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "skills": {
-    "vlog-coordinator": "1.0.6",
-    "vlog-material-planner": "1.0.6",
+    "vlog-coordinator": "1.0.7",
+    "vlog-material-planner": "1.0.7",
     "vlog-editor": "1.0.5",
     "vlog-bgm": "1.0.6",
     "vlog-style": "2.0.4",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
-  "role_skills_release": "1.0.6",
-  "source_review": "User-approved two-round retrospective on Planner-first editorial routing, source timing, and verification evidence.",
+  "role_skills_release": "1.0.7",
+  "source_review": "Two-round production retrospective on action endpoints, versioned handoffs and evidence for the approved V4.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
