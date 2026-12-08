@@ -2,14 +2,14 @@
   "schema_version": 1,
   "skills": {
     "vlog-coordinator": "1.0.7",
-    "vlog-material-planner": "1.1.0",
+    "vlog-material-planner": "1.1.1",
     "vlog-editor": "1.0.5",
-    "vlog-bgm": "1.0.7",
+    "vlog-bgm": "1.0.8",
     "vlog-style": "2.0.5",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
-  "role_skills_release": "1.1.0",
-  "source_review": "Two-round V15 retrospective on cut timing, music continuity, voiceover and cover style; approved Casey and Murch planning workflow.",
+  "role_skills_release": "1.1.1",
+  "source_review": "V9 production retrospective and one independent review on in-shot speed changes and music, speech and location sound handoffs.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
