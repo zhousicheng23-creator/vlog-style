@@ -2,14 +2,14 @@
   "schema_version": 1,
   "skills": {
     "vlog-coordinator": "1.0.7",
-    "vlog-material-planner": "1.1.1",
-    "vlog-editor": "1.0.5",
+    "vlog-material-planner": "1.1.2",
+    "vlog-editor": "1.0.6",
     "vlog-bgm": "1.0.8",
-    "vlog-style": "2.0.5",
+    "vlog-style": "2.0.6",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
-  "role_skills_release": "1.1.1",
-  "source_review": "V9 production retrospective and one independent review on in-shot speed changes and music, speech and location sound handoffs.",
+  "role_skills_release": "1.1.2",
+  "source_review": "V11 production retrospective and one independent review on conversational subtitles, consistent positioning and time labels, and targeted location-dialogue gain.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
