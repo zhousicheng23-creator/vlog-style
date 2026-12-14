@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "skills": {
-    "vlog-coordinator": "1.0.7",
-    "vlog-material-planner": "1.1.2",
-    "vlog-editor": "1.0.6",
+    "vlog-coordinator": "1.2.0",
+    "vlog-material-planner": "1.2.0",
+    "vlog-editor": "1.0.7",
     "vlog-bgm": "1.0.8",
-    "vlog-style": "2.0.6",
+    "vlog-style": "2.1.0",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
-  "role_skills_release": "1.1.2",
-  "source_review": "V11 production retrospective and one independent review on conversational subtitles, consistent positioning and time labels, and targeted location-dialogue gain.",
+  "role_skills_release": "1.2.0",
+  "source_review": "V8 production retrospective and one independent review of action-led pacing, workout cuts, conversational captions, and selective icons.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
