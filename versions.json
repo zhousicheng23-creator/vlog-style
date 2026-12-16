@@ -2,10 +2,10 @@
   "schema_version": 1,
   "skills": {
     "vlog-coordinator": "1.2.0",
-    "vlog-material-planner": "1.2.0",
+    "vlog-material-planner": "1.2.1",
     "vlog-editor": "1.0.7",
-    "vlog-bgm": "1.0.8",
-    "vlog-style": "2.1.0",
+    "vlog-bgm": "1.0.9",
+    "vlog-style": "2.1.1",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
