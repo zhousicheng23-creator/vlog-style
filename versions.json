@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "skills": {
-    "vlog-coordinator": "1.2.0",
-    "vlog-material-planner": "1.2.1",
-    "vlog-editor": "1.0.7",
+    "vlog-coordinator": "1.3.0",
+    "vlog-material-planner": "1.2.2",
+    "vlog-editor": "1.1.0",
     "vlog-bgm": "1.0.9",
-    "vlog-style": "2.1.1",
+    "vlog-style": "2.1.2",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
-  "role_skills_release": "1.2.0",
-  "source_review": "V8 production retrospective and one independent review of action-led pacing, workout cuts, conversational captions, and selective icons.",
+  "role_skills_release": "1.3.0",
+  "source_review": "Swim V6 production retrospective on body pacing, opening cuts, editable captions and cover preview delivery.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
