@@ -2,14 +2,14 @@
   "schema_version": 1,
   "skills": {
     "vlog-coordinator": "1.3.0",
-    "vlog-material-planner": "1.2.2",
-    "vlog-editor": "1.1.0",
-    "vlog-bgm": "1.0.9",
-    "vlog-style": "2.1.2",
+    "vlog-material-planner": "1.2.3",
+    "vlog-editor": "1.1.1",
+    "vlog-bgm": "1.0.10",
+    "vlog-style": "2.1.3",
     "video-transitions": "1.1.2",
     "vlog-retrospective": "1.0.1"
   },
   "role_skills_release": "1.3.0",
-  "source_review": "Swim V6 production retrospective on body pacing, opening cuts, editable captions and cover preview delivery.",
+  "source_review": "Energy V6 retrospective on continuous shot action, complete exercise reps, and music transitions.",
   "version_policy": "Version changed skills individually: patch fixes, minor compatible additions, major incompatible responsibilities or rules. Report versions and publication commit after each authorized iteration."
 }
